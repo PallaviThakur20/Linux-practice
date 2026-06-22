@@ -1,0 +1,4 @@
+pwd    # gives present working directory
+ls     # lists all files in the folder
+mkdir firstdir   # creates a directory 
+
