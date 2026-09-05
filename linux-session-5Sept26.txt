@@ -1,0 +1,1106 @@
+Script started on 2026-09-05 09:56:32+00:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="133" LINES="33"]
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mwhoami
+[?2004lec2-user
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mhostnamectl
+[?2004l Static hostname: ip-172-31-3-213.ap-southeast-1.compute.internal
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: ec23c8ee7989677fce57dd8472150e6f
+         Boot ID: 1f560c79e2c4475fa447a112f037b14f
+  Virtualization: amazon
+Operating System: Amazon Linux 2023.12.20260817
+     CPE OS Name: cpe:2.3:o:amazon:amazon_linux:2023
+          Kernel: Linux 6.18.41-94.142.amzn2023.x86_64
+    Architecture: x86-64
+ Hardware Vendor: Amazon EC2
+  Hardware Model: t3.micro
+Firmware Version: 1.0
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mdate
+[?2004lSat Sep  5 09:56:53 UTC 2026
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mtime
+[?2004l
+real	0m0.000s
+user	0m0.000s
+sys	0m0.000s
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mtimedatectl
+[?2004l               Local time: Sat 2026-09-05 09:57:04 UTC
+           Universal time: Sat 2026-09-05 09:57:04 UTC
+                 RTC time: Sat 2026-09-05 09:57:04
+                Time zone: n/a (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mman whoam[K[K[K[K[K[K[K[K[Kls
+[?2004llinux-session-5Sept26.txt
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mls -l
+[?2004ltotal 0
+-rw-r--r--. 1 ec2-user ec2-user 0 Sep  5 09:56 linux-session-5Sept26.txt
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mpwd
+[?2004l/home/ec2-user/Linux-Commands-Practice
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mls -la
+[?2004ltotal 0
+drwxr-xr-x. 2 ec2-user ec2-user  39 Sep  5 09:56 [0m[01;34m.[0m
+drwx------. 4 ec2-user ec2-user 126 Sep  5 09:17 [01;34m..[0m
+-rw-r--r--. 1 ec2-user ec2-user   0 Sep  5 09:56 linux-session-5Sept26.txt
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mmkdir testdir
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mls -lrtalrt
+[?2004ltotal 0
+drwx------. 4 ec2-user ec2-user 126 Sep  5 09:17 [0m[01;34m..[0m
+-rw-r--r--. 1 ec2-user ec2-user   0 Sep  5 09:56 linux-session-5Sept26.txt
+drwxrwxr-x. 2 ec2-user ec2-user   6 Sep  5 09:58 [01;34mtestdir[0m
+drwxr-xr-x. 3 ec2-user ec2-user  54 Sep  5 09:58 [01;34m.[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice [1;35m$ [0mcd testdir
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir [1;35m$ [0mls -lart
+[?2004ltotal 0
+drwxr-xr-x. 3 ec2-user ec2-user 54 Sep  5 09:58 [0m[01;34m..[0m
+drwxrwxr-x. 2 ec2-user ec2-user  6 Sep  5 09:58 [01;34m.[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir [1;35m$ [0mmkdir test1 test2 ts[Kest3
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 2 ec2-user ec2-user 6 Sep  5 09:58 [0m[01;34mtest3[0m
+drwxrwxr-x. 2 ec2-user ec2-user 6 Sep  5 09:58 [01;34mtest2[0m
+drwxrwxr-x. 2 ec2-user ec2-user 6 Sep  5 09:58 [01;34mtest1[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir [1;35m$ [0mcd test1
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mmkdir -p FirstDir/Child1Dir?[K/ChildDir2/Childd[KDir3[K[C3Dir[1P/Child3Dir2Dir/Child3Dir[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 3 ec2-user ec2-user 23 Sep  5 09:59 [0m[01;34mFirstDir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mtree FirstDir
+[?2004lbash: tree: command not found
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mtree
+[?2004lbash: tree: command not found
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0m[7msudo yum install tree -y[27msudo yum install tree -y
+[?2004lLast metadata expiration check: 14:34:49 ago on Fri Sep  4 19:26:26 2026.
+Dependencies resolved.
+=====================================================================================================================================
+ Package                  Architecture               Version                                   Repository                       Size
+=====================================================================================================================================
+Installing:
+ [1m[32mtree                    (B[m x86_64                     1.8.0-6.amzn2023.0.2                      amazonlinux                      56 k
+
+Transaction Summary
+=====================================================================================================================================
+Install  1 Package
+
+Total download size: 56 k
+Installed size: 113 k
+Downloading Packages:
+                                                    [===                                           ] ---  B/s |   0  B     --:-- ETAtree-1.8.0-6.amzn2023.0.2.x86_64.rpm             0% [                                              ] ---  B/s |   0  B     --:-- ETAtree-1.8.0-6.amzn2023.0.2.x86_64.rpm                                                                 1.4 MB/s |  56 kB     00:00    
+-------------------------------------------------------------------------------------------------------------------------------------
+Total                                                                                                693 kB/s |  56 kB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                                             1/1 
+  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [                                                                        ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [====================                                                    ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [========================================                                ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [=====================================================                   ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [======================================================                  ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [================================================================        ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [====================================================================    ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64 [======================================================================= ] 1/1  Installing       : tree-1.8.0-6.amzn2023.0.2.x86_64                                                                            1/1 
+  Running scriptlet: tree-1.8.0-6.amzn2023.0.2.x86_64                                                                            1/1 
+  Verifying        : tree-1.8.0-6.amzn2023.0.2.x86_64                                                                            1/1 
+=====================================================================================================================================
+WARNING:
+  A newer release of "Amazon Linux" is available.
+
+  Available Versions:
+
+  Version 2023.12.20260831:
+    Run the following command to upgrade to 2023.12.20260831:
+
+      dnf upgrade --releasever=2023.12.20260831
+
+    Release notes:
+     https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes-2023.12.20260831.html
+
+=====================================================================================================================================
+
+Installed:
+  tree-1.8.0-6.amzn2023.0.2.x86_64                                                                                                   
+
+Complete!
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mtree FirstDir
+[?2004l[01;34mFirstDir[0m
+└── [01;34mChild1Dir[0m
+    └── [01;34mChild2Dir[0m
+        └── [01;34mChild3Dir[0m
+
+3 directories, 0 files
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mrmdir FirstDir
+[?2004lrmdir: failed to remove 'FirstDir': Directory not empty
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mrmdir -r FirstDir
+[?2004lrmdir: invalid option -- 'r'
+Try 'rmdir --help' for more information.
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mrm -ri FirstDir
+[?2004lrm: descend into directory 'FirstDir'? yes
+rm: descend into directory 'FirstDir/Child1Dir'? yes
+rm: descend into directory 'FirstDir/Child1Dir/Child2Dir'? No
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 3 ec2-user ec2-user 23 Sep  5 09:59 [0m[01;34mFirstDir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mcd FirstDir
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 3 ec2-user ec2-user 23 Sep  5 09:59 [0m[01;34mChild1Dir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir [1;35m$ [0mcd Child1Dir/
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 3 ec2-user ec2-user 23 Sep  5 09:59 [0m[01;34mChild2Dir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcd ..
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir [1;35m$ [0mcd ..
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mrm -ri FirstDir
+[?2004lrm: descend into directory 'FirstDir'? yes
+rm: descend into directory 'FirstDir/Child1Dir'? yes
+rm: descend into directory 'FirstDir/Child1Dir/Child2Dir'? yes
+rm: remove directory 'FirstDir/Child1Dir/Child2Dir/Child3Dir'? yes
+rm: remove directory 'FirstDir/Child1Dir/Child2Dir'? yes
+rm: remove directory 'FirstDir/Child1Dir'? No
+rm: remove directory 'FirstDir'? No
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 3 ec2-user ec2-user 23 Sep  5 09:59 [0m[01;34mFirstDir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1 [1;35m$ [0mcd FirstDir/
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+drwxrwxr-x. 2 ec2-user ec2-user 6 Sep  5 10:04 [0m[01;34mChild1Dir[0m
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir [1;35m$ [0mcd Child1Dir/
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtouch NewFile1
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+-rw-rw-r--. 1 ec2-user ec2-user 0 Sep  5 10:06 NewFile1
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtopuch[K[K[K[K[Kouch New=[K=[K[K[K[KFile2 D[KFile3
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 0
+-rw-rw-r--. 1 ec2-user ec2-user 0 Sep  5 10:06 NewFile1
+-rw-rw-r--. 1 ec2-user ec2-user 0 Sep  5 10:06 File3
+-rw-rw-r--. 1 ec2-user ec2-user 0 Sep  5 10:06 File2
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcat File 2[K[K2
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcat > File2
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it a has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+======================================================================================================
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.======      
+---------------------------------------------------------------------------------------------------------------------
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.^C
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 12
+-rw-rw-r--. 1 ec2-user ec2-user     0 Sep  5 10:06 NewFile1
+-rw-rw-r--. 1 ec2-user ec2-user     0 Sep  5 10:06 File3
+-rw-rw-r--. 1 ec2-user ec2-user 11787 Sep  5 10:10 File2
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcat File2
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+======================================================================================================
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+---------------------------------------------------------------------------------------------------------------------
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mheafd[K[Kd File2
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtail File2
+[?2004l
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mhead -n 2 G[KFile2
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtail -n 1 File2
+[?2004l
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtail -n 2 File2
+[?2004lMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mtail -f File2
+[?2004l
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+^C
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mmore File1[K2
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+[7m--More--(16%)[27mLinux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+[7m--More--(33%)[27m======================================================================================================
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+[7m--More--(50%)[27mThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+---------------------------------------------------------------------------------------------------------------------
+[7m--More--(67%)[27mThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d
+[7m--More--(85%)[27mocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w
+ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su
+ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been
+ the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a
+re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals
+ are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f
+or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki
+ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet
+te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as
+ they are freely distributable. Current policy recommends the GFDL.
+
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mless File2
+[?2004l[?1049h[22;0;0t[?1h=Writing into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals  are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+[7mFile2[27m[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KAA[K[K:[K[K [KESCESC[KOO[KBB[KLinux Network Administrator's Guide is one book in the series.
+:[K[K [KESCESC[KOO[KBB[KThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d :[K[K [KESCESC[KOO[KBB[Kocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w :[K[K [KESCESC[KOO[KBB[Kith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su :[K[K [KESCESC[KOO[KBB[Kch as professional system administrators, but it also contains tutorials for beginners.
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KHistory
+:[K[K [KESCESC[KOO[KBB[KThe LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been :[K[K [KESCESC[KOO[KBB[K the first Linux related website ever.[citation needed]
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KToday, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a :[K[K [KESCESC[KOO[KBB[Kre available in print from major technical publishers including O'Reilly.
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KIn 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KAs of 2025, the most recent update to an LDP guide was in March 2014.[3]
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KContent
+:[K[K [KESCESC[KOO[KBB[KThe LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals :[K[K [KESCESC[KOO[KBB[K are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f :[K[K [KESCESC[KOO[KAA[K[HMThe LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMContent
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KBB[KContent
+:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMAs of 2025, the most recent update to an LDP guide was in March 2014.[3]
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMIn 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMre available in print from major technical publishers including O'Reilly.
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMToday, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM the first Linux related website ever.[citation needed]
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMThe LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMHistory
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMch as professional system administrators, but it also contains tutorials for beginners.
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w[33;1H[K:[K[K/[Ktt[Kaa[Kkk[Kll[Kee[K[K[Kee[K[1;1Hocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w [2;1Hith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su [3;1Hch as professional system administrators, but it also contains tutorials for beginners.
+[4;1H
+[5;1HHistory
+[6;1HThe LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been [7;1H the first Linux related website ever.[citation needed]
+[8;1H
+[9;1HToday, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a [10;1Hre available in print from major technical publishers including O'Reilly.
+[11;1H
+[12;1HIn 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+[13;1H
+[14;1HAs of 2025, the most recent update to an LDP guide was in March 2014.[3]
+[15;1H
+[16;1HContent
+[17;1HThe LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals [18;1H are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f [19;1Hor an ISP.
+[20;1H
+[21;1HVery broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki [22;1Hng.
+[23;1H
+[24;1HThe LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet [25;1Hte and Linux Focus.
+[26;1H
+[27;1HMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as [28;1H they are freely distributable. Current policy recommends the GFDL.
+[29;1H
+[30;1HLinux Network Administrator's Guide is one book in the series.
+[31;1HThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d [32;1Hocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w [33;1H[1;1Hocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w [2;1Hith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su [3;1Hch as professional system administrators, but it also contains tutorials for beginners.
+[4;1H
+[5;1HHistory
+[6;1HThe LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been [7;1H the first Linux related website ever.[citation needed]
+[8;1H
+[9;1HToday, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a [10;1Hre available in print from major technical publishers including O'Reilly.
+[11;1H
+[12;1HIn 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+[13;1H
+[14;1HAs of 2025, the most recent update to an LDP guide was in March 2014.[3]
+[15;1H
+[16;1HContent
+[17;1HThe LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals [18;1H are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f [19;1Hor an ISP.
+[20;1H
+[21;1HVery broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki [22;1Hng.
+[23;1H
+[24;1HThe LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet [25;1Hte and Linux Focus.
+[26;1H
+[27;1HMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as [28;1H they are freely distributable. Current policy recommends the GFDL.
+[29;1H
+[30;1HLinux Network Administrator's Guide is one book in the series.
+[31;1HThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d [32;1Hocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w [33;1Hith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals :[K[K are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f :[K[Kor an ISP.
+:[K[K
+:[K[KVery broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki :[K[Kng.
+:[K[K
+:[K[KThe LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet :[K[Kte and Linux Focus.
+:[K[K
+:[K[KMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as :[K[K they are freely distributable. Current policy recommends the GFDL.
+:[K[K
+:[K[KLinux Network Administrator's Guide is one book in the series.
+:[K[K======================================================================================================
+:[K[KThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d :[K[K/[Kocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+:[K[K/[KThe LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals  are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals :[K[K/[K are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+---------------------------------------------------------------------------------------------------------------------
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+:[K[K/[KThe LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals  are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d ocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w ith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su ch as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been  the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a re available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals :[K[K/[K are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7m(END)[27m[K[K/[K[K[7mPattern not found  (press RETURN)[27m[33;1H[K[K/[K[K[7mPattern not found  (press RETURN)[27m[33;1H[K[H[2J[HThe LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals  are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7m(END)[27m[K[K [KESCESC[Kqq[K[7m(END)[27m[K[H[2J[HThe LDP published many "HOWTO" documents that instruct a user on the specific steps to [7mtake[27m to achieve a desired goal.[4] These goals  are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network f or an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networki ng.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet te and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as  they are freely distributable. Current policy recommends the GFDL.
+
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7m(END)[27m[K[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMContent
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMAs of 2025, the most recent update to an LDP guide was in March 2014.[3]
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMIn 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMre available in print from major technical publishers including O'Reilly.
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMToday, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those a[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM the first Linux related website ever.[citation needed]
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMThe LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMHistory
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMch as professional system administrators, but it also contains tutorials for beginners.
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMith their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users su[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMocumentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and w[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMThe Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related d[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HMLinux Network Administrator's Guide is one book in the series.
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[HM they are freely distributable. Current policy recommends the GFDL.
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HM
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMte and Linux Focus.
+[33;1H[K:[K[K [KESCESC[KOO[KAA[K[HMThe LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazet[33;1H[K:[K[K [KESCESC[KOO[KBB[Kte and Linux Focus.
+:[K[K [KESCESC[KOO[KBB[K
+:[K[K [KESCESC[KOO[KBB[KMuch of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as :[K[K[?1l>[?1049l[23;0;0t]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcp File2 CopiedFile2
+[?2004l]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mls -lrt
+[?2004ltotal 24
+-rw-rw-r--. 1 ec2-user ec2-user     0 Sep  5 10:06 NewFile1
+-rw-rw-r--. 1 ec2-user ec2-user     0 Sep  5 10:06 File3
+-rw-rw-r--. 1 ec2-user ec2-user 11787 Sep  5 10:10 File2
+-rw-rw-r--. 1 ec2-user ec2-user 11787 Sep  5 10:15 CopiedFile2
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mcat CopiedFile2 
+[?2004lWriting into File2 any random stuffs 
+Masking the file big by copying contents so that it has multiple pages of contents
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+======================================================================================================
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+---------------------------------------------------------------------------------------------------------------------
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+Linux Network Administrator's Guide is one book in the series.
+The Linux Documentation Project (LDP) is a dormant all-volunteer project that maintains a large collection of GNU and Linux-related documentation and publishes the collection online.[1] It began as a way for hackers to share their documentation with each other and with their users, and for users to share documentation with each other. Its documents tend to be oriented towards experienced users such as professional system administrators, but it also contains tutorials for beginners.
+
+History
+The LDP originally began as an FTP site in 1992, but it went on the World Wide Web at MetaLab in 1993.[1] It is believed to have been the first Linux related website ever.[citation needed]
+
+Today, the LDP serves over 475 documents contributed by even more authors. About a dozen of them are book length, and most of those are available in print from major technical publishers including O'Reilly.
+
+In 2008, LDP started The LDP Wiki; the wiki has since gone offline with the last entry dating to 2016.[2]
+
+As of 2025, the most recent update to an LDP guide was in March 2014.[3]
+
+Content
+The LDP published many "HOWTO" documents that instruct a user on the specific steps to take to achieve a desired goal.[4] These goals are sometimes very specific, such as configuring a particular modem, and sometimes very broad, such as how to administer a network for an ISP.
+
+Very broad topics were covered in the guides, which are book-length documents, usually on broad subjects such as security or networking.
+
+The LDP also published Frequently Asked Question (FAQ) lists, man pages and other documents, as well as two webzines, the Linux Gazette and Linux Focus.
+
+Much of the LDP collection is licensed under the GNU Free Documentation License (GFDL). Many other licenses are also used, as long as they are freely distributable. Current policy recommends the GFDL.
+
+]0;ec2-user@ip-172-31-3-213:~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir[?2004h[1;32mec2-user@ip-172-31-3-213 [1;34m~/Linux-Commands-Practice/testdir/test1/FirstDir/Child1Dir [1;35m$ [0mexit
+[?2004lexit
+
+Script done on 2026-09-05 10:16:08+00:00 [COMMAND_EXIT_CODE="0"]
